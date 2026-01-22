@@ -1,80 +1,51 @@
-# Malicious-Files-and-URL-detection-app 🤖
-Analysing Files and URL to detect whether malicious or not and classifying URLs into different categories.
+# Malicious File and URL Detection Application
 
-# Templates/index.html file: 🤖
+A sophisticated security analysis tool that leverages Google Gemini 1.5 Flash AI to detect malicious files and URLs, providing real-time threat classification and security assessment.
 
+## 🔍 Overview
 
-The index.html in the Templates folder contains HTML in Jinja 2 template , CSS code for design and JavaScript code for Logic.
+This application provides comprehensive security analysis for files and URLs, utilizing advanced AI-powered detection to identify potential threats and classify URLs into distinct security categories.
 
+## ✨ Features
 
-# The main.py file: 🤖
+- **File Analysis**: Upload and analyze files to detect potential malicious content
+- **URL Classification**: Categorize URLs into four security levels:
+  - **Benign** ✅ - Safe and trustworthy
+  - **Phishing** ⚠️ - Fraudulent websites designed to steal sensitive information
+  - **Malware** 🦠 - URLs that distribute viruses and malicious software
+  - **Defacement** 🚫 - Compromised websites displaying unauthorized content
+- **AI-Powered Detection**: Utilizes Google Gemini 1.5 Flash for accurate threat assessment
+- **Real-time Results**: Instant analysis and classification
 
+## 🏗️ Architecture
 
-This file contains the main backend code.Used Flask framework. Incorporated Google Gemini 1.5 flash Generative AI model to detect the scam files and the malicious URLs by putting prompts  and
+### Backend (`main.py`)
+- Built with Flask framework
+- Integrates Google Gemini 1.5 Flash Generative AI model
+- Implements secure API key management using environment variables
+- Processes file uploads and URL submissions
+- Generates detailed security assessments
 
+### Frontend (`templates/index.html`)
+- Responsive HTML5 interface with Jinja2 templating
+- Modern CSS styling for enhanced user experience
+- JavaScript-powered interactive elements
+- Clean and intuitive design
 
-also classify the given URL into *Benign , *Phishing , *Malware and *Defacement.
+## 🎯 Performance
 
-Benign means SAFE ✅.....Phishing means FRAUDULENT WEBSITE FOR STEALING SENSITIVE INFO ☠️.....Malware means URLs THAT DISTRIBUTE VIRUS🦠 and Defacement means HACKED WEBSITE THAT DISPLAYS UNAUTHERIZED CONTENTS🚩
+The application achieves **over 85% accuracy** in detecting malicious files and URLs, providing reliable security assessments for various threat types.
 
+## 🚀 Getting Started
 
-# Accuracy: 🎯
+### Prerequisites
+- Python 3.7+
+- Flask
+- Google Gemini API key
 
-The app predicts the malicious files and URLs with more than 85% of accuracy.🚀
+### Installation
 
-
-# Lessons learnt During making this project: 🚧
-
-
-Learnt to use Generative AI model in a project🤖
-
-Learnt some good coding habits. For Eg: Not to use an API key directly on the main code. But make a .env file and then use it in a project 💡
-
-
-
-# DEMO 🚀
-
-
-![Screenshot 2025-05-16 013523](https://github.com/user-attachments/assets/9a1f70fe-791b-4cef-9dbd-e3ed97a40935)
-
-
-
-THIS IS THE DEMO WHEN A CLEAN FILE IS PUT TO TEST 
-
-
-
-![Screenshot 2025-05-16 013624](https://github.com/user-attachments/assets/fb381e62-52d2-433e-b66c-c284944d3749)
-
-
-
-
-THIS IS THE RESULT WHEN A CLEAN URL IS PUT TO TEST
-
-
-
-![Screenshot 2025-05-16 013714](https://github.com/user-attachments/assets/a3b54d85-320a-4e5c-95a1-a0714d41206c)
-
-
-
-THIS IS THE RESULT WHEN A URL IS SUSPECTED TO BE A PHISHING URL
-
-
-
-![Screenshot 2025-05-16 013813](https://github.com/user-attachments/assets/86e37212-0ee0-4a6e-a9b0-5002cb49bbc0)
-
-
-
-
-THIS IS THE RESULT WHEN A URL IS SUSPECTED TO BE A MALWARE URL IS PUT TO TEST
-
-
-
-
-
-
-
-
-
-
-
-
+1. Clone the repository:
+```bash
+git clone https://github.com/richochetclementine1315/.Malicious-File-and-URL-detection-app.git
+cd .Malicious-File-and-URL-detection-app
